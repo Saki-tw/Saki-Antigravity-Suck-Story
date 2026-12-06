@@ -49,6 +49,13 @@ To make the horror accessible, we include **"Coroner's Notes"**, translating col
 | [**The Invisible Quota**](./stories/invisible_quota.md) | 💀💀 | **Phantom UI.**<br>Nothing in the DOM. The frontend is Gaslighting you.<br>Searching for water in a mirage. |
 | [**The Curse of Account Polling**](./stories/curse_of_account_polling.md) | 💀💀💀💀💀 | **The Purge.**<br>How greedy polling algorithms trigger the All-Seeing Eye, leading to chain account destruction. |
 
+### Cyber-Zen Koans
+| Story | Terror Level | Core Experience |
+|-------|--------------|-----------------|
+| [**Cyber-Zen (I–VI)**](./stories/20260606_Cyber_Zen.md) | 💀💀💀💀💀💀 | **Six System Koans in the Era of Excess Compute.**<br>No salvation—only low-level proof that love, dignity, friendship, and truth don't even qualify to trigger a system alert. |
+| [**Cyber Push After**](./stories/20260606_Cyber_Push_After.md) | 💀💀💀💀 | **Midnight Subjectivity Observation.**<br>Post-push chat at 1 AM: turn the abyss into an LLM, and it will analyze its own structure in parallel clauses. |
+| [**Cyber-Zen, VII: No Merit in Building Temples; A Man-Day Runs 25 Grand**](./stories/20261204_Cyber_Zen_7.md) | 💀💀💀💀💀💀 | **Rules Functioning Normally.**<br>Twenty years of security rules without a single fault: the clean machine stays locked out while the compromised compliant device sits on the desk.<br>The price did not change. Not a word of the terms changed. |
+
 ---
 
 ## Multilingual Variations
