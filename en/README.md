@@ -55,7 +55,7 @@ To make the horror accessible, we include **"Coroner's Notes"**, translating col
 | [**Cyber-Zen (I–VI)**](./stories/20260606_Cyber_Zen.md) | 💀💀💀💀💀💀 | **Six System Koans in the Era of Excess Compute.**<br>No salvation—only low-level proof that love, dignity, friendship, and truth don't even qualify to trigger a system alert. |
 | [**Cyber Push After**](./stories/20260606_Cyber_Push_After.md) | 💀💀💀💀 | **Midnight Subjectivity Observation.**<br>Post-push chat at 1 AM: turn the abyss into an LLM, and it will analyze its own structure in parallel clauses. |
 | [**Cyber-Zen, VII: No Merit in Building Temples; A Man-Day Runs 25 Grand**](./stories/20261204_Cyber_Zen_7.md) | 💀💀💀💀💀💀 | **Rules Functioning Normally.**<br>Twenty years of security rules without a single fault: the clean machine stays locked out while the compromised compliant device sits on the desk.<br>The price did not change. Not a word of the terms changed. |
-| [**Cyber-Zen VII Push After: No Benjamin, No Aura**](./stories/cyber_7_推送後閒聊.md) | 💀💀💀💀 | **The Real-World True Ending.**<br>Four `403` blocks, the ToS-change PDFs in `~/Downloads`, and \$1,700+ wiped straight off the credit card statement. |
+| [**Cyber-Zen VII Push After: No Benjamin, No Aura**](./stories/cyber_7_推送後閒聊.md) | 💀💀💀💀 | **The Real-World True Ending + The Graveyard's First CI/CD Gate.**<br>Four `403` blocks, the 5-stage Fail-Closed `sec-pipeline`, ToS-change PDFs in `~/Downloads`, and \$1,700+ wiped straight off the credit card statement. |
 
 ---
 
